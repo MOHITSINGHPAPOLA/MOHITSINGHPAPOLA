@@ -41,24 +41,24 @@
 <tr>
 <td width="50%" valign="top" align="center">
 
-<a href="https://blog.reapsec.com/sendai-htb"><img src="https://cdn.hashnode.com/uploads/covers/6873376c37ec115b36ed53d8/1a5a55e3-2036-44ef-9106-fd9a311a9653.png" alt="Sendai" width="100%" /></a>
+<a href="https://blog.reapsec.com/funboxeasyenum-proving-grounds-play"><img src="https://cdn.hashnode.com/uploads/covers/6873376c37ec115b36ed53d8/ac3074f1-984e-45f8-89c9-e0d812c6aba3.png" alt="FunboxEasyEnum" width="100%" /></a>
 
-### [Sendai](https://blog.reapsec.com/sendai-htb)
+### [FunboxEasyEnum](https://blog.reapsec.com/funboxeasyenum-proving-grounds-play)
 
-<sub>06 August 2026</sub>
+<sub>02 January 2027</sub>
 
-<a href="https://blog.reapsec.com/sendai-htb"><b>Read the writeup &rarr;</b></a>
+<a href="https://blog.reapsec.com/funboxeasyenum-proving-grounds-play"><b>Read the writeup &rarr;</b></a>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<a href="https://blog.reapsec.com/airtouch-htb"><img src="https://cdn.hashnode.com/uploads/covers/6873376c37ec115b36ed53d8/b799d39c-7c33-4f1b-91bf-67db2636faac.png" alt="AirTouch" width="100%" /></a>
+<a href="https://blog.reapsec.com/gaara-proving-grounds-play"><img src="https://cdn.hashnode.com/uploads/covers/6873376c37ec115b36ed53d8/39a996eb-ae06-48ef-9a40-f36de283de05.png" alt="Gaara" width="100%" /></a>
 
-### [AirTouch](https://blog.reapsec.com/airtouch-htb)
+### [Gaara](https://blog.reapsec.com/gaara-proving-grounds-play)
 
-<sub>19 April 2026</sub>
+<sub>02 January 2027</sub>
 
-<a href="https://blog.reapsec.com/airtouch-htb"><b>Read the writeup &rarr;</b></a>
+<a href="https://blog.reapsec.com/gaara-proving-grounds-play"><b>Read the writeup &rarr;</b></a>
 
 </td>
 </tr>
